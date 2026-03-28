@@ -1,0 +1,2 @@
+# AqualinkdDaemon
+AqualinkD has moved
